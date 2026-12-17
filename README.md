@@ -1,14 +1,16 @@
 # DailyTourneysv1
 
+> Daily Tourneys is a Django-based web application for listing and managing esports events
+
 ## About
 
 Daily Tourneys is a Django-based web application for listing and managing esports events
 
-- **Main language:** JavaScript
-- **Origin:** This is an original repository.
-- **Last updated:** 2025-12-24
+## Tech stack
 
-## Files
+- **Main language:** JavaScript
+
+## Project structure
 
 - `.github/`
 - `backend/`
@@ -16,6 +18,14 @@ Daily Tourneys is a Django-based web application for listing and managing esport
 - `docker-compose.yml`
 - `frontend/`
 
+## Getting started
+
+Run instructions are not written yet. Check the files listed above.
+
 ## Status
 
-Work in progress. Add setup and usage steps here once they are confirmed.
+Last updated 2026-12-17.
+
+## License
+
+No license file yet.
